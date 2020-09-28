@@ -8,7 +8,7 @@
 </head>
 <body>
     <p>
-        <img src="AboutMe.jpg" />
+        <img src="https://github.com/carwyndoan/CS472/blob/master/AboutMe.JPG" />
         <h3>Duc Phuoc Doan</h3>
         <ul>
             <li>HTML</li>
